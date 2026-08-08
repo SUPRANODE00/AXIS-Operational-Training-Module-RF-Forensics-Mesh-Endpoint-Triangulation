@@ -1,0 +1,12 @@
+=== AXIS FIELD FORENSICS AUDIT MANIFEST ===
+
+## Core Forensic Metric Reference
+
+| Operational Metric | Source Parameter | Target Objective |
+| :--- | :--- | :--- |
+| **Precision Timestamp** | GPS/NTP Stratum 1 | Verifiable chain-of-custody logging |
+| **Spatial Coordinates** | Spherical $(r, \theta, \phi) \rightarrow (x,y,z)$ | Target localization within 3D grid |
+| **Network Telemetry** | Socket logs, MCC/MNC, Cellular IP | Controller IP and server origin identification |
+| **Signal Inversion Management** | Differential RSSI & phase alignment | Baseline ground state restoration |
+
+---

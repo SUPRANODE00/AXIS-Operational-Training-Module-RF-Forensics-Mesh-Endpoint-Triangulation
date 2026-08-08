@@ -1,5 +1,3 @@
-# AXIS-Operational-Training-Module-RF-Forensics-Mesh-Endpoint-Triangulation
-
 # AXIS Operational Training Module: RF Forensics & Mesh Endpoint Triangulation
 
 ![Repository Status](https://img.shields.io/badge/Status-Active%20Field%20Engineering-blue)
@@ -67,4 +65,3 @@ $$z = r \cos\theta$$
 ---
 
 ## Architecture Pipeline
-
